@@ -1,2 +1,7 @@
-# demo-estudio-de-abogados-plesa
-Demo web para Estudio de Abogados Plesa — diseñada por eterlab.
+# Estudio de Abogados Plesa
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
